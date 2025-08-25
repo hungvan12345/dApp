@@ -1,0 +1,413 @@
+{    "inactive":"非アクティブ",
+    "active":"アクティブ",
+    "prize": "賞品",
+     "rank": "ランク",
+    "awards_season": "アワードシーズン",
+    "minesweeper_description":"クラシックなマインスイーパーに飛び込んで、グリッドを攻略しよう！ 1回のプレイには2,000ポイントが必要で、あなたの戦略と正確さが試されます。ランキングを駆け上がり、エリートの仲間入りを目指そう。シーズン終了時には、上位プレイヤーが総額100ドルの素晴らしい賞品を獲得します。あなたの実力を証明してみませんか？今すぐ挑戦しよう！",
+    "flappy_description":"伝説の Flappy JFOX であなたのスキルを試してみましょう！1回の挑戦には2,000コインが必要で、リーダーボードの頂点を目指すチャンスがあります。激しく競い合い、偉業を目指せ！シーズン終了時には、トッププレイヤーに総額500ドルの限定報酬が贈られます",
+     "lottery_spinner_description":"ロトスピナーホイールを回して運試しをしましょう！1回のスピンには30,000コインが必要で、素晴らしい賞品を獲得するチャンスがあります。賞金総額は最大500ドル！運はあなたに微笑むでしょうか？今すぐスピンして確認しよう！",
+    "not_enough_points": "ポイントが足りません",
+    "warning_connect_social": "警告: 共有するには少なくとも1つのソーシャルプラットフォームを接続する必要があります。",
+    "share_on_social": "ソーシャルでシェア",
+    "referral_code": "추천 코드",
+    "share_to_claim": "共有して賞品を受け取ろう！",
+    "no_reward": "報酬がありません！",
+    "reward": "アイテム",
+    "confirm":"確認する",
+    "confirm_text":"ログアウトしてもよろしいですか？",
+    "comming_soon":"近日公開",
+    "logout":"ログアウト",
+  "welcome": {
+      "title": "JFox宝くじへようこそ",
+      "airdrop_check": "エアドロップの確認",
+      "tele": {
+          "title": "Telegram プレミアム",
+          "checking": "確認中...",
+          "yes": "はい",
+          "no": "いいえ"
+      },
+      "account": {
+          "title": "アカウント年齢",
+          "age": "{{years}} 年"
+      },
+      "description": "Telegramアカウント情報が確認されました。JFOX宝くじを探索する準備が整いました！",
+      "dont_show_again": "再表示しない",
+      "action": "始めましょう！"
+  },
+      "navbar": {
+          "missions": "ミッション",
+          "games": "ゲーム",
+          "airdrop": "エアドロップ",
+          "friends": "友達",
+          "profile": "プロフィール",
+          "settings": "設定",
+          "message": "メッセージ "
+      },
+      "tabs": {
+          "leaders_board": "リーダーボード",
+          "notifications": "通知",
+          "languages": "言語",
+          "lottery_spinner_history": "履歴",
+          "activities": "アクティビティ"
+      },
+      "error": {
+          "title": "ページが見つかりません",
+          "description": "お探しのページは存在しないか、移動された可能性があります。",
+          "back": "ホームに戻る",
+          "404": "エラーコード: 404 | 見つかりません"
+      },
+      "airdrop": {
+          "avatar": {
+              "title": "プロフィールをカスタマイズ",
+              "choose_avatar": "アバターを選択",
+              "choose_frame": "フレームの色を選択",
+              "choose_archivement": "実績を選択"
+          },
+          "tree_coin": {
+              "title": "毎日コインを獲得",
+              "tree_level": "レベル",
+              "watered": "今日は{{time}}回水やりしました"
+          },
+          "errors": {
+              "water_failed": "再度エサをあげる前にしばらくお待ちください。"
+          },
+          "success": {
+              "water": "ごちそうさまでした"
+          },
+          "help_dialog": {
+              "title": "コインを獲得する方法は？",
+              "app_name": "Lottery JFox",
+              "welcome": "Lottery JFoxへようこそ！あなたのフレンドリーなキツネの相棒が富と喜びをもたらす楽しくてやりがいのあるゲームです！",
+              "how_to_play": "遊び方:",
+              "tap_fox": {
+                  "title": "キツネをタップ:",
+                  "description": "キツネをタップするたびに、一定量のコインを報酬として受け取ります。ただし、キツネは4時間に1回しかコインをくれないので、必ず戻ってきて富を集めてください。"
+              },
+              "feed_fox": {
+                  "title": "キツネにエサをあげる:",
+                  "description": "キツネを強くて寛大にするために、魚でエサをあげてください！エサをあげるたびにキツネのレベルが上がり、より大きな報酬が解除されます。"
+              },
+              "level_up": {
+                  "title": "レベルアップ:",
+                  "description": "キツネには6つのレベルがあり、新しいレベルになるたびに獲得するコインの量が大幅に増加します。"
+              },
+              "features": "特徴:",
+              "companion": {
+                  "title": "可愛い相棒:",
+                  "description": "キツネがレベルアップするにつれて、より可愛く活発になるのを見てください。"
+              },
+              "rewards": {
+                  "title": "進歩的な報酬:",
+                  "description": "レベルが高いほど報酬も大きくなります！キツネをレベルアップさせて、収益を最大化しましょう。"
+              },
+              "gameplay": {
+                  "title": "シンプルなゲームプレイ:",
+                  "description": "簡単に遊べて、すべての年齢層に楽しいです。タップして、エサをあげて、集めるだけ！"
+              },
+              "ready": "キツネの世話をして富を増やす準備はできていますか？",
+              "start": "今すぐLottery JFoxをプレイして、バーチャルペットと絆を深めながらコインを獲得するスリルを楽しみましょう！ 🦊💰"
+          },
+          "fox": {
+              "coin_tap": "{{coins}} / タップごと"
+          }
+      },
+      "settings": {
+          "title": "設定",
+          "terms": "利用規約とポリシー",
+          "sound": "音",
+          "language": {
+              "title": "言語を選択",
+              "select_default": "言語を選択",
+              "en": "英語",
+              "en-US": "英語（アメリカ）",
+              "en-GB": "英語（イギリス）",
+              "fr": "フランス語",
+              "fr-FR": "フランス語（フランス）",
+              "fr-CA": "フランス語（カナダ）",
+              "de": "ドイツ語",
+              "de-DE": "ドイツ語（ドイツ）",
+              "es": "スペイン語",
+              "es-ES": "スペイン語（スペイン）",
+              "es-MX": "スペイン語（メキシコ）",
+              "vi": "ベトナム語",
+              "vi-VN": "ベトナム語（ベトナム）",
+              "ru": "ロシア語",
+              "ru-RU": "ロシア語（ロシア）",
+              "zh": "中国語",
+              "zh-CN": "中国語（簡体字）",
+              "zh-TW": "中国語（繁体字）",
+              "ja": "日本語",
+              "ja-JP": "日本語（日本）",
+              "ko": "韓国語",
+              "ko-KR": "韓国語（韓国）",
+              "ar": "アラビア語",
+              "ar-SA": "アラビア語（サウジアラビア）",
+              "ar-EG": "アラビア語（エジプト）"
+          },
+          "referral": {
+              "title": "紹介者になる"
+          },
+          "delete": {
+              "title": "アカウントを削除",
+              "popup": {
+                  "title": "本当にアカウントを削除しますか？",
+                  "description": "ゲームの進捗状況、実績、購入履歴を含むすべてのデータが永久に削除されます",
+                  "cancel": "キャンセル",
+                  "delete": "アカウントを削除"
+              }
+          }
+      },
+      "missions": {
+          "title": "日常の活動",
+          "description": "アクティビティを完了して実績をレベルアップしましょう",
+          "tab_missions": {
+              "daily": "デイリー",
+              "events": "コミュニティ",
+              "tasks": "活動",
+              "community": "コミュニティ"
+          },
+          "claim_your_reward": "報酬を受け取る",
+          "error_loading_missions": "ミッションの読み込み中にエラーが発生しました",
+          "action_btn": {
+              "start": "開始",
+              "completed": "完了",
+              "pending": "保留中",
+              "claim": "受け取る",
+              "coming_soon": "近日公開！"
+          }
+      },
+      "friends": {
+          "title": "友達を招待",
+          "description": "あなたと友達の両方がボーナスを受け取ります",
+          "add": {
+              "title": "招待を送る",
+              "description": "あなたと友達のため"
+          },
+          "add_premium": {
+              "title": "Telegram Premiumで友達を招待",
+              "description": "あなたと友達のため"
+          },
+          "become_referral_btn": "紹介者になる",
+          "referral": {
+              "title": "紹介者になる",
+              "description": "友達の紹介者になるには、紹介リンクを追加してください。その後、あなたは彼らの紹介者として登録されます。このアクションは元に戻せないことに注意してください",
+              "add_btn": "追加"
+          },
+          "list_friends": {
+              "title": "友達リスト",
+              "no_friends_invited": "まだ誰も招待していません"
+          },
+          "invite_btn": "友達を招待",
+          "invite_text": "この素晴らしいLottery JFOX Telegram Mini Appに参加してください！",
+          "copy_btn": {
+              "success": "リンクをクリップボードにコピーしました！",
+              "error": "リンクをクリップボードにコピー中にエラーが発生しました！"
+          }
+      },
+      "profile": {
+          "titles": {
+              "profile": "プロフィール詳細",
+  "wallets_miniapp": "JFoxでウォレットに接続",
+  "wallets_device": "デバイス上のウォレットに接続",
+  "connect_social": "ソーシャルネットワークに接続する"
+          },
+          "total_coin": {
+              "title": "総コイン数",
+              "popup": {
+                  "title": "総コイン数",
+                  "description": "このセクションでは、さまざまなアクティビティを通じて獲得したコインの総数を表示します。コインは、報酬の解除、イベントへの参加、またはコミュニティでの進捗状況の表示に使用できます。"
+              }
+          },
+          "transactions": {
+              "title": "取引",
+              "popup": {
+                  "title": "取引",
+                  "description": "ここでは、完了した取引の総数が表示されます。取引には、コインの送信、アイテムの購入、または報酬の交換が含まれます。アクティビティを追跡して情報を把握してください。"
+              }
+          },
+          "friends": {
+              "title": "友達",
+              "popup": {
+                  "title": "友達",
+                  "description": "これは、プラットフォームで接続した友達の数を示します。友達が多いほど、コラボレーション、フレンドリーな競争、ソーシャルインタラクションが可能になり、体験が向上します。"
+              }
+          },
+          "achievements": {
+              "title": "実績",
+              "popup": {
+                  "title": "実績",
+                  "description": "あなたの実績は、達成したマイルストーンの視覚的表現です。チャレンジを完了したり、目標を達成したり、コミュニティのアクティブな参加者になることでバッジを収集してください。実績を誇らしげに表示して、他の人をインスパイアしましょう！"
+              }
+          },
+          "wallet": {
+              "title": "{{wallet}}に接続",
+              "alert": {
+                  "success": "{{wallet}}に正常に接続しました",
+                  "failure": "{{wallet}}に接続できませんでした"
+              }
+          }
+      },
+      "game": {
+          "title": "ゲーム",
+          "description": "どこでもゲームをプレイ",
+          "our_game": {
+              "title": "私たちのゲーム",
+              "play_btn": "プレイ",
+              "coming_soon_btn": "近日公開",
+              "lottery_game": {
+                  "history": {
+                      "title": "履歴"
+                  },
+                  "error": {
+                      "title": "残高不足",
+                      "description": "ルーレットを回すには{{maxCoinPerSpin}}コインが必要です"
+                  },
+                  "ranking": "トップ{{top}}ランキング",
+                  "dialog": {
+                      "title": "おめでとうございます",
+                      "description": "あなたは獲得しました",
+                      "claim_btn": "受け取る",
+                      "special_note": "{{rewards}}を獲得しました！報酬を受け取るには、{{time}}日以内にソーシャルメディアに投稿をシェアしてください。"
+                  },
+                  "help": {
+                      "title": "ヘルプ",
+                      "step_1": {
+                          "title": "1. ホイールを回す",
+                          "description_1": "\"回す\"ボタンをクリックしてホイールを開始します。",
+                          "description_2": "ホイールが回転し、ゆっくりと停止するのを見てください。"
+                      },
+                      "step_2": {
+                          "title": "2. 結果を待つ",
+                          "description_1": "ホイールが停止すると、矢印が指すセグメントがあなたの賞品を示します。",
+                          "description_2": "賞品を獲得した場合、おめでとうございます！そうでない場合は、もう一度試して運を試してください。"
+                      },
+                      "step_3": {
+                          "title": "3. 賞品を受け取る",
+                          "description_1": "当たりセグメントに着地した場合、賞品を受け取るための指示に従ってください。",
+                          "description_2": "賞品はアカウントに追加されたり、メールで送信されたり、その場で交換されたりする場合があります。"
+                      },
+                      "step_4": {
+                          "title": "4. 責任を持ってプレイする:",
+                          "description_1": "各スピンは、ゲームルールに応じてクレジットまたはトークンがかかる場合があります。",
+                          "description_2": "責任を持ってゲームを楽しみ、自分で制限を設定してください。"
+                      },
+                      "got_it": "わかりました",
+                      "good_luck": "幸運を祈ります。常にあなたに幸運が訪れますように！"
+                  },
+                  "spins_left": "残りスピン数",
+                  "prizes": {
+                      "title": "利用可能な賞品",
+                      "description": "ホイールを回して、これらの素晴らしい賞品を獲得するチャンスがあります:",
+                      "prize_1": {
+                          "title": "500ポイント",
+                          "description": "500ポイントを獲得します。"
+                      },
+                      "prize_2": {
+                          "title": "1000ポイント",
+                          "description": "1000ポイントを獲得します。"
+                      },
+                      "prize_3": {
+                          "title": "3000ポイント",
+                          "description": "3000ポイントを獲得します。"
+                      },
+                      "prize_4": {
+                          "title": "5000ポイント",
+                          "description": "5000ポイントを獲得します。"
+                      },
+                      "prize_5": {
+                          "title": "追加の無料スピン",
+                          "description": "追加の無料スピンを1回獲得します。"
+                      },
+                      "prize_6": {
+                          "title": "10000ポイント",
+                          "description": "10000ポイントを獲得します。"
+                      },
+                      "prize_7": {
+                          "title": "24時間ポイント2倍",
+                          "description": "次の24時間以内に獲得したすべてのポイントが2倍になります。"
+                      },
+                      "prize_8": {
+                          "title": "1ドルの現金報酬",
+                          "description": "1ドルの現金を獲得します。"
+                      },
+                      "prize_9": {
+                          "title": "400 Jfoxトークン",
+                          "description": "400 Jfoxトークンを獲得します。"
+                      },
+                      "prize_10": {
+                          "title": "0.02 Solトークン",
+                          "description": "0.02 Solトークンを獲得します。"
+                      }
+                  },
+                  "top_player": "トップ{{players}}プレイヤー"
+              }
+          },
+          "other_game": {
+              "title": "その他のゲーム",
+              "content": "近日公開"
+          },
+          "explore_btn": "もっと探す",
+          "alerts": {
+              "coming_soon_alert": "近日公開"
+          }
+      },
+      "notifications": {
+          "taskReward": "タスク報酬を受け取りました",
+          "referralBonus": "紹介ボーナスを獲得しました",
+          "lotteryEntry": "宝くじエントリー",
+          "spinnerReward": "スピナー報酬",
+          "treeShakeReward": "木揺れ報酬",
+          "swap": "トークンスワップ",
+          "default": "新しい通知",
+          "earnPoints": "ポイントを獲得しました",
+          "spendPoints": "ポイントを使用しました",
+          "status": "ステータス",
+          "frequency": "頻度",
+          "completedAt": "完了日時",
+          "type": "タイプ",
+          "description": "説明",
+          "empty": "まだ通知はありません",
+          "error": "通知の読み込み中にエラーが発生しました"
+      },
+      "common": {
+          "no_more_data": "これ以上データはありません"
+      },
+      "leaderboard": {
+          "error": "リーダーボードの読み込み中にエラーが発生しました",
+          "empty": "ユーザーが見つかりませんでした",
+          "userRanking": "ユーザーランキング",
+          "totalUsers": "ユーザー"
+      },
+      "message": {
+      "community": {
+          "title": "コミュニティ",
+          "ask_me": "何でも聞いてください...",
+          "placeholder": "メッセージを入力...",
+          "room": {
+              "title": "あなたのJFoxルーム",
+              "thumbnail": "あなたのルーム",
+              "description": "説明",
+              "specialties": "専門分野",
+              "favorite": "お気に入りに追加",
+              "remove_favorite": "お気に入りから削除",
+              "join": "今すぐ参加"
+          }
+      },
+      "jfox": {
+          "title": "JFox",
+          "ask_me": "何でも聞いてください...",
+          "placeholder": "メッセージを入力...",
+          "room": {
+              "title": "あなたのJFoxルーム",
+              "thumbnail": "あなたのボット",
+              "description": "説明",
+              "specialties": "専門分野",
+              "favorite": "お気に入りに追加",
+              "remove_favorite": "お気に入りから削除",
+              "chat_with": "{{bot}}とチャット中",
+              "chat": "今すぐチャット"
+          }
+      }
+  }
+  }
+  

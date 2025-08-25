@@ -1,0 +1,413 @@
+{   "inactive":"Inactivo",
+    "active":"Activo",
+    "prize": "Premio",
+     "rank": "Rango",
+    "awards_season": "Temporada de premios",
+    "minesweeper_description":"¡Sumérgete en el clásico Buscaminas y supera la cuadrícula! Cada partida requiere 2.000 puntos para jugar, desafiando tu estrategia y precisión. Sube en la clasificación para asegurar tu lugar entre la élite. Al final de la temporada, los mejores jugadores compartirán premios increíbles, con un total de recompensas de hasta $100. ¿Crees que tienes lo necesario? ¡Comienza a jugar ahora!",
+    "flappy_description":"¡Pon a prueba tus habilidades en el icónico Flappy JFOX! Cada intento cuesta 2.000 monedas, ofreciéndote la oportunidad de llegar a lo más alto del ranking. ¡Compite con determinación y apunta a la grandeza! Al final de la temporada, los mejores jugadores ganarán recompensas exclusivas, con un bote total de premios de hasta 500 $.",
+    "lottery_spinner_description":"¡Gira la ruleta de la suerte y pon a prueba tu suerte! Cada giro cuesta 30,000 monedas y te da la oportunidad de ganar premios increíbles. Con un pozo total de recompensas de hasta $500, las apuestas nunca han sido tan altas. ¿Te sonreirá la suerte? ¡Gira ahora y descúbrelo!",
+    "not_enough_points": "No tienes suficientes puntos",
+    "warning_connect_social": "Advertencia: Debe conectar al menos una plataforma social para compartir.",
+    "share_on_social": "Compartir en redes sociales",
+    "referral_code": "Código de referido",
+    "share_to_claim": "¡Comparte para reclamar tu premio!",
+     "no_reward": "¡No hay recompensas disponibles!",
+     "reward": "Artículo",
+    "confirm":"Confirmar",
+    "confirm_text":"¿Estás seguro de que quieres cerrar sesión?",
+  "comming_soon":"Próximamente",
+  "logout":"Cerrar sesión",
+  "welcome": {
+      "title": "Bienvenido a la Lotería JFox",
+      "airdrop_check": "Verificación de Airdrop",
+      "tele": {
+          "title": "Telegram Premium",
+          "checking": "Verificando...",
+          "yes": "Sí",
+          "no": "No"
+      },
+      "account": {
+          "title": "Antigüedad de la Cuenta",
+          "age": "{{years}} años"
+      },
+      "description": "La información de tu cuenta de Telegram ha sido verificada. ¡Estás listo para explorar la Lotería JFOX!",
+      "dont_show_again": "No mostrar esto nuevamente",
+      "action": "¡Empecemos!"
+  },
+      "navbar": {
+          "missions": "Misiones",
+          "games": "Juegos",
+          "airdrop": "Airdrop",
+          "friends": "Amigos",
+          "profile": "Perfil",
+          "settings": "Configuración",
+          "message": "Mensaje"
+      },
+      "tabs": {
+          "leaders_board": "Tabla de líderes",
+          "notifications": "Notificaciones",
+          "languages": "Idiomas",
+          "lottery_spinner_history": "Historial",
+          "activities": "Actividades"
+      },
+      "error": {
+          "title": "Página no encontrada",
+          "description": "La página que buscas no existe o ha sido movida.",
+          "back": "Volver al inicio",
+          "404": "Código de error: 404 | No encontrado"
+      },
+      "airdrop": {
+          "avatar": {
+              "title": "Personaliza tu perfil",
+              "choose_avatar": "Elige tu avatar",
+              "choose_frame": "Elige el color del marco",
+              "choose_archivement": "Elige un logro"
+          },
+          "tree_coin": {
+              "title": "Gana monedas diariamente",
+              "tree_level": "Nivel",
+              "watered": "Regado {{time}} veces hoy"
+          },
+          "errors": {
+              "water_failed": "Por favor espera antes de alimentar de nuevo."
+          },
+          "success": {
+              "water": "Gracias por tu comida"
+          },
+          "help_dialog": {
+              "title": "¿Cómo ganar monedas?",
+              "app_name": "Lottery JFox",
+              "welcome": "¡Bienvenido a Lottery JFox, un juego divertido y gratificante donde tu amigable compañero zorro te trae riqueza y alegría!",
+              "how_to_play": "Cómo jugar:",
+              "tap_fox": {
+                  "title": "Toca al zorro:",
+                  "description": "Cada vez que toques al zorro, recibirás una cierta cantidad de monedas como recompensa. ¡Pero hay una condición! El zorro solo puede darte monedas una vez cada 4 horas, así que asegúrate de volver para recolectar tu fortuna."
+              },
+              "feed_fox": {
+                  "title": "Alimenta al zorro:",
+                  "description": "Para ayudar a tu zorro a crecer más fuerte y generoso, ¡aliméntalo con pescado! Cada alimentación aumenta el nivel del zorro, desbloqueando mayores recompensas."
+              },
+              "level_up": {
+                  "title": "Subir de nivel:",
+                  "description": "El zorro tiene 6 niveles, y con cada nuevo nivel, la cantidad de monedas que ganas aumentará significativamente."
+              },
+              "features": "Características:",
+              "companion": {
+                  "title": "Compañero adorable:",
+                  "description": "Mira cómo tu zorro se vuelve más lindo y vivaz a medida que sube de nivel."
+              },
+              "rewards": {
+                  "title": "Recompensas progresivas:",
+                  "description": "¡Mayores niveles significan mayores recompensas! Esfuérzate por subir de nivel a tu zorro y maximiza tus ganancias."
+              },
+              "gameplay": {
+                  "title": "Juego simple:",
+                  "description": "Fácil de jugar y divertido para todas las edades. ¡Solo toca, alimenta y recolecta!"
+              },
+              "ready": "¿Estás listo para cuidar a tu zorro y hacer crecer tu fortuna?",
+              "start": "¡Comienza a jugar Lottery JFox ahora y disfruta la emoción de ganar monedas mientras te conectas con tu mascota virtual! 🦊💰"
+          },
+          "fox": {
+              "coin_tap": "{{coins}} / por toque"
+          }
+      },
+      "settings": {
+          "title": "Configuración",
+          "terms": "Términos y Política",
+          "sound": "Sonido",
+          "language": {
+              "title": "Selecciona tu idioma",
+              "select_default": "Selecciona un idioma",
+              "en": "Inglés",
+              "en-US": "Inglés (Estados Unidos)",
+              "en-GB": "Inglés (Reino Unido)",
+              "fr": "Francés",
+              "fr-FR": "Francés (Francia)",
+              "fr-CA": "Francés (Canadá)",
+              "de": "Alemán",
+              "de-DE": "Alemán (Alemania)",
+              "es": "Español",
+              "es-ES": "Español (España)",
+              "es-MX": "Español (México)",
+              "vi": "Vietnamita",
+              "vi-VN": "Vietnamita (Vietnam)",
+              "ru": "Ruso",
+              "ru-RU": "Ruso (Rusia)",
+              "zh": "Chino",
+              "zh-CN": "Chino (Simplificado)",
+              "zh-TW": "Chino (Tradicional)",
+              "ja": "Japonés",
+              "ja-JP": "Japonés (Japón)",
+              "ko": "Coreano",
+              "ko-KR": "Coreano (Corea del Sur)",
+              "ar": "Árabe",
+              "ar-SA": "Árabe (Arabia Saudita)",
+              "ar-EG": "Árabe (Egipto)"
+          },
+          "referral": {
+              "title": "Convertirse en referido"
+          },
+          "delete": {
+              "title": "Eliminar cuenta",
+              "popup": {
+                  "title": "¿Estás seguro de que quieres eliminar tu cuenta?",
+                  "description": "Todos tus datos, incluido el progreso del juego, logros y compras se eliminarán permanentemente",
+                  "cancel": "Cancelar",
+                  "delete": "Eliminar cuenta"
+              }
+          }
+      },
+      "missions": {
+          "title": "Actividades Diarias",
+          "description": "Completa actividades para mejorar tus logros",
+          "tab_missions": {
+              "daily": "Diario",
+              "events": "Comunidad",
+              "tasks": "Actividades",
+              "community": "Comunidad"
+          },
+          "claim_your_reward": "Reclama tu recompensa",
+          "error_loading_missions": "Error al cargar las misiones",
+          "action_btn": {
+              "start": "Comenzar",
+              "completed": "Completado",
+              "pending": "Pendiente",
+              "claim": "Reclamar",
+              "coming_soon": "¡Próximamente!"
+          }
+      },
+      "friends": {
+          "title": "Invitar amigos",
+          "description": "Tú y tu amigo recibirán bonificaciones",
+          "add": {
+              "title": "Enviar invitación",
+              "description": "para ti y tu amigo"
+          },
+          "add_premium": {
+              "title": "Invita a un amigo con Telegram Premium",
+              "description": "para ti y tu amigo"
+          },
+          "become_referral_btn": "Convertirse en referido",
+          "referral": {
+              "title": "Convertirse en referido",
+              "description": "Para convertirte en el referido de tu amigo, agrega su enlace de referencia. Después de eso, serás registrado como su referido. Es importante tener en cuenta que esta acción es irreversible",
+              "add_btn": "Agregar"
+          },
+          "list_friends": {
+              "title": "Lista de tus amigos",
+              "no_friends_invited": "Aún no has invitado a nadie"
+          },
+          "invite_btn": "Invitar amigo",
+          "invite_text": "¡Únete a mí en esta increíble Mini App de Telegram Lottery JFOX!",
+          "copy_btn": {
+              "success": "¡Enlace copiado al portapapeles!",
+              "error": "¡Error al copiar el enlace al portapapeles!"
+          }
+      },
+      "profile": {
+          "titles": {
+              "profile": "Detalles del perfil",
+  "wallets_miniapp": "Conectar con monederos en JFox",
+  "wallets_device": "Conectar con monederos en tu dispositivo",
+  "connect_social": "Conectar con la red social"
+          },
+          "total_coin": {
+              "title": "Monedas totales",
+              "popup": {
+                  "title": "Monedas totales",
+                  "description": "Esta sección muestra el número total de monedas que has ganado a través de varias actividades. Las monedas pueden usarse para desbloquear recompensas, participar en eventos o mostrar tu progreso en la comunidad."
+              }
+          },
+          "transactions": {
+              "title": "Transacciones",
+              "popup": {
+                  "title": "Transacciones",
+                  "description": "Aquí encontrarás el recuento total de transacciones que has completado. Las transacciones incluyen enviar monedas, comprar artículos o canjear recompensas. Mantén un registro de tu actividad para estar informado."
+              }
+          },
+          "friends": {
+              "title": "Amigos",
+              "popup": {
+                  "title": "Amigos",
+                  "description": "Esto muestra la cantidad de amigos con los que te has conectado en la plataforma. Tener más amigos mejora tu experiencia permitiendo colaboración, competencia amistosa e interacciones sociales."
+              }
+          },
+          "achievements": {
+              "title": "Logros",
+              "popup": {
+                  "title": "Logros",
+                  "description": "Tus logros son una representación visual de los hitos que has alcanzado. Colecciona insignias completando desafíos, alcanzando objetivos o siendo un participante activo en la comunidad. ¡Muestra tus logros con orgullo para inspirar a otros!"
+              }
+          },
+          "wallet": {
+              "title": "Conectar con {{wallet}}",
+              "alert": {
+                  "success": "Conectado exitosamente a {{wallet}}",
+                  "failure": "No conectado a {{wallet}}"
+              }
+          }
+      },
+      "game": {
+          "title": "Juegos",
+          "description": "Juega tus juegos en cualquier lugar",
+          "our_game": {
+              "title": "Nuestros juegos",
+              "play_btn": "Jugar",
+              "coming_soon_btn": "Próximamente",
+              "lottery_game": {
+                  "history": {
+                      "title": "Historial"
+                  },
+                  "error": {
+                      "title": "Saldo insuficiente",
+                      "description": "Necesitas {{maxCoinPerSpin}} monedas para girar la rueda"
+                  },
+                  "ranking": "Top {{top}} ranking",
+                  "dialog": {
+                      "title": "Felicidades",
+                      "description": "Has ganado",
+                      "claim_btn": "Reclamar",
+                      "special_note": "¡Has ganado {{rewards}}! Para reclamar tu recompensa, comparte una publicación en las redes sociales dentro de {{time}} días."
+                  },
+                  "help": {
+                      "title": "Ayuda",
+                      "step_1": {
+                          "title": "1. Gira la rueda",
+                          "description_1": "Haz clic en el botón \"Girar\" para comenzar la rueda.",
+                          "description_2": "Observa cómo gira la rueda y lentamente se detiene."
+                      },
+                      "step_2": {
+                          "title": "2. Espera el resultado",
+                          "description_1": "Cuando la rueda se detenga, el segmento señalado por la flecha indicará tu premio.",
+                          "description_2": "Si ganas un premio, ¡felicidades! Si no, inténtalo de nuevo y prueba tu suerte."
+                      },
+                      "step_3": {
+                          "title": "3. Reclama tu premio",
+                          "description_1": "Si caes en un segmento ganador, sigue las instrucciones para reclamar tu premio.",
+                          "description_2": "Los premios pueden agregarse a tu cuenta, enviarse a tu correo electrónico o canjearse en el lugar."
+                      },
+                      "step_4": {
+                          "title": "4. Juega responsablemente:",
+                          "description_1": "Cada giro puede costar créditos o tokens, dependiendo de las reglas del juego.",
+                          "description_2": "Disfruta del juego responsablemente y establece un límite para ti mismo."
+                      },
+                      "got_it": "Entendido",
+                      "good_luck": "¡Buena suerte, y que las probabilidades estén siempre a tu favor!"
+                  },
+                  "spins_left": "Giros restantes",
+                  "prizes": {
+                      "title": "Premios disponibles",
+                      "description": "Gira la rueda para tener la oportunidad de ganar uno de estos increíbles premios:",
+                      "prize_1": {
+                          "title": "500 puntos",
+                          "description": "Recibe 500 puntos."
+                      },
+                      "prize_2": {
+                          "title": "1000 puntos",
+                          "description": "Recibe 1000 puntos."
+                      },
+                      "prize_3": {
+                          "title": "3000 puntos",
+                          "description": "Recibe 3000 puntos."
+                      },
+                      "prize_4": {
+                          "title": "5000 puntos",
+                          "description": "Recibe 5,000 puntos."
+                      },
+                      "prize_5": {
+                          "title": "Giro extra gratis",
+                          "description": "Recibe 1 giro adicional gratis."
+                      },
+                      "prize_6": {
+                          "title": "10000 puntos",
+                          "description": "Recibe 10000 puntos."
+                      },
+                      "prize_7": {
+                          "title": "Doble puntos por 24 horas",
+                          "description": "Todos los puntos que ganes en las próximas 24 horas se duplicarán."
+                      },
+                      "prize_8": {
+                          "title": "$1 en efectivo",
+                          "description": "Recibe $1 en efectivo."
+                      },
+                      "prize_9": {
+                          "title": "400 tokens Jfox",
+                          "description": "Recibe 400 tokens Jfox."
+                      },
+                      "prize_10": {
+                          "title": "0.02 tokens Sol",
+                          "description": "Recibe 0.02 tokens Sol."
+                      }
+                  },
+                  "top_player": "Top {{players}} jugadores"
+              }
+          },
+          "other_game": {
+              "title": "Otros juegos",
+              "content": "Próximamente"
+          },
+          "explore_btn": "Explorar más",
+          "alerts": {
+              "coming_soon_alert": "Próximamente"
+          }
+      },
+      "notifications": {
+          "taskReward": "Recompensa de tarea recibida",
+          "referralBonus": "Bono de referencia ganado",
+          "lotteryEntry": "Entrada de lotería",
+          "spinnerReward": "Recompensa de giro",
+          "treeShakeReward": "Recompensa de sacudir árbol",
+          "swap": "Intercambio de tokens",
+          "default": "Nueva notificación",
+          "earnPoints": "Puntos ganados",
+          "spendPoints": "Puntos gastados",
+          "status": "Estado",
+          "frequency": "Frecuencia",
+          "completedAt": "Completado el",
+          "type": "Tipo",
+          "description": "Descripción",
+          "empty": "Aún no hay notificaciones",
+          "error": "Error al cargar las notificaciones"
+      },
+      "common": {
+          "no_more_data": "No hay más datos"
+      },
+      "leaderboard": {
+          "error": "Error al cargar la tabla de líderes",
+          "empty": "No se encontraron usuarios",
+          "userRanking": "Ranking de usuario",
+          "totalUsers": "usuarios"
+      },
+      "message": {
+      "community": {
+          "title": "Comunidad",
+          "ask_me": "Pregúntame cualquier cosa...",
+          "placeholder": "Escribe tu mensaje...",
+          "room": {
+              "title": "Tu Sala JFox",
+              "thumbnail": "Tus Salas",
+              "description": "Descripción",
+              "specialties": "Especialidades",
+              "favorite": "Añadir a Favoritos",
+              "remove_favorite": "Eliminar de Favoritos",
+              "join": "Únete ahora"
+          }
+      },
+      "jfox": {
+          "title": "JFox",
+          "ask_me": "Pregúntame cualquier cosa...",
+          "placeholder": "Escribe tu mensaje...",
+          "room": {
+              "title": "Tu Sala JFox",
+              "thumbnail": "Tus Bots",
+              "description": "Descripción",
+              "specialties": "Especialidades",
+              "favorite": "Añadir a Favoritos",
+              "remove_favorite": "Eliminar de Favoritos",
+              "chat_with": "Chateando con {{bot}}",
+              "chat": "Chatear Ahora"
+          }
+      }
+  }
+  }
+  

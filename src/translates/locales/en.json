@@ -1,0 +1,413 @@
+{   "inactive":"Inactive",
+    "active":"Active",
+    "prize": "Prize",
+    "rank": "Rank",
+     "awards_season": "Awards Season",
+    "minesweeper_description":"Dive into the classic Minesweeper and outsmart the grid! Each game requires 2,000 points to play, challenging your strategy and precision. Climb the rankings to secure your place among the elite. At season's end, top performers will share incredible prizes, with the total rewards reaching $100. Think you've got what it takes? Start sweeping now!",
+    "flappy_description":"Test your skills in the iconic Flappy JFOX! Each attempt costs 2,000 coins, giving you the chance to soar to the top of the leaderboard. Compete fiercely and aim for greatness! At the end of the season, the best players will win exclusive rewards, with a prize pool totaling $500.",
+    "lottery_spinner_description":"Take a spin and test your luck with the Lottery Spinner Wheel! Each spin costs 30,000 coins, offering you the chance to win incredible prizes. With a total reward pool of up to $500, the stakes have never been higher. Will fortune smile upon you? Spin now and find out!",
+    "not_enough_points": "You don't have enough points",
+    "warning_connect_social": "Warning: You need to connect at least one social platform to share.",
+    "share_on_social": "Share on Social",
+    "referral_code": "Referral Code",
+    "share_to_claim": "Share to Claim Your Prize!",
+    "no_reward": "No rewards available!",
+    "reward": "Item",
+  "confirm":"Confirm",
+  "confirm_text":"Are you sure you want to log out?",
+  "comming_soon":"Comming Soon",
+  "logout":"Logout",
+  "welcome": {
+      "title": "Welcome to Lottery JFox",
+      "airdrop_check": "Airdrop Checking",
+      "tele":{
+          "title": "Telegram Premium",
+          "checking": "Checking...",
+          "yes": "Yes",
+          "no": "No"
+      },
+      "account": {
+          "title": "Account Age",
+          "age": "{{years}} years"
+      },
+      "description": "Your Telegram account information has been verified. You're ready to explore JFOX Lottery!",
+      "dont_show_again": "Don't show this again",
+      "action": "Let's Start!"
+  },
+  "navbar": {
+      "missions": "Activity",
+      "games": "Games",
+      "airdrop": "Airdrop",
+      "friends": "Friends",
+      "profile": "Profile",
+      "settings": "Settings",
+      "chat": "Chat"
+  },
+  "tabs": {
+      "leaders_board": "Leaders board",
+      "notifications": "Notifications",
+      "languages": "Languages",
+      "lottery_spinner_history": "History",
+      "activities": "Activities"
+  },
+  "error": {
+      "title": "Page Not Found",
+      "description": "The page you're looking for doesn't exist or has been moved.",
+      "back": "Back to home",
+      "404": "Error Code: 404 | Not Found"
+  },
+  "airdrop": {
+      "avatar": {
+          "title": "Customize Your Profile",
+          "choose_avatar": "Choose Your Avatar",
+          "choose_frame": "Choose Frame Color",
+          "choose_achievement": "Choose an Achievement"
+      },
+      "tree_coin": {
+          "title": "Earn coins daily",
+          "tree_level": "Level",
+          "watered": "Watered {{time}} times left today"
+      },
+      "errors": {
+          "water_failed": "Please wait before feed again."
+      },
+      "success": {
+          "water": "Thank for your meal"
+      },
+      "help_dialog": {
+          "title": "How to earn coins?",
+          "app_name": "Lottery JFox",
+          "welcome": "Welcome to Lottery JFox, a fun and rewarding game where your friendly fox companion brings you wealth and joy!",
+          "how_to_play": "How to Play:",
+          "tap_fox": {
+              "title": "Tap the Fox:",
+              "description": "Every time you tap on the fox, you will receive a certain amount of coins as a reward. But there's a catch! The fox can only give you coins once every 4 hours, so make sure to come back and collect your fortune."
+          },
+          "feed_fox": {
+              "title": "Feed the Fox:",
+              "description": "To help your fox grow stronger and more generous, feed it with fish! Each feeding increases the fox's level, unlocking greater rewards."
+          },
+          "level_up": {
+              "title": "Level Up:",
+              "description": "The fox has 6 levels, and with every new level, the amount of coins you earn will significantly increase."
+          },
+          "features": "Features:",
+          "companion": {
+              "title": "Adorable Companion:",
+              "description": "Watch your fox become cuter and livelier as it levels up."
+          },
+          "rewards": {
+              "title": "Progressive Rewards:",
+              "description": "Higher levels mean bigger rewards! Work hard to level up your fox and maximize your earnings."
+          },
+          "gameplay": {
+              "title": "Simple Gameplay:",
+              "description": "Easy to play and fun for all ages. Just tap, feed, and collect!"
+          },
+          "ready": "Are you ready to take care of your fox and grow your fortune?",
+          "start": "Start playing Lottery JFox now and enjoy the thrill of earning coins while bonding with your virtual pet! 🦊💰"
+      },
+      "fox": {
+          "coin_tap": "{{coins}} / per tap"
+      }
+  },
+  "settings": {
+      "title": "Settings",
+      "terms": "Terms and Policy",
+      "sound": "Sound",
+      "language": {
+          "title": "Select your language",
+          "select_default": "Select a language",
+          "en": "English",
+          "en-US": "English (United States)",
+          "en-GB": "English (United Kingdom)",
+          "fr": "French",
+          "fr-FR": "French (France)",
+          "fr-CA": "French (Canada)",
+          "de": "German",
+          "de-DE": "German (Germany)",
+          "es": "Spanish",
+          "es-ES": "Spanish (Spain)",
+          "es-MX": "Spanish (Mexico)",
+          "vi": "Vietnamese",
+          "vi-VN": "Vietnamese (Vietnam)",
+          "ru": "Russian",
+          "ru-RU": "Russian (Russia)",
+          "zh": "Chinese",
+          "zh-CN": "Chinese (Simplified)",
+          "zh-TW": "Chinese (Traditional)",
+          "ja": "Japanese",
+          "ja-JP": "Japanese (Japan)",
+          "ko": "Korean",
+          "ko-KR": "Korean (South Korea)",
+          "ar": "Arabic",
+          "ar-SA": "Arabic (Saudi Arabia)",
+          "ar-EG": "Arabic (Egypt)"
+      },
+      "referral": {
+          "title": "Become a referral"     
+      },
+      "delete": {
+          "title": "Delete account",
+          "popup": {
+              "title": "Are you sure you want to delete your account ?",
+              "description": "All your data including game progress, achievements, purchases will be permanently deleted",
+              "cancel": "Cancel",
+              "delete": "Delete account"
+          }
+      }
+  },
+  "missions": {
+      "title": "Daily Activities",
+      "description": "Complete activities to level up your achievements",
+      "tab_missions": {
+          "daily": "Daily",
+          "events": "Events",
+          "tasks": "Activities",
+          "community": "Community"
+      },
+      "claim_your_reward": "Claim your reward",
+      "error_loading_missions": "Error loading missions",
+      "action_btn": {
+          "start": "Start",
+          "completed": "Completed",
+          "pending": "Pending",
+          "claim": "Claim",
+          "coming_soon": "Coming Soon!"
+      }
+  },
+  "friends": {
+      "title": "Invite friends",
+      "description": "You and your friend will receive bonuses",
+      "add": {
+          "title": "Send Invite",
+          "description": "for you and your friend"
+      },
+      "add_premium": {
+          "title": "Invite a friend with Telegram Premium",
+          "description": "for you and your friend"
+      },
+      "become_referral_btn": "Become a referral",
+      "referral": {
+          "title": "Become a referral",
+          "description": "To become your friend’s referral, add their referral link. After that, you will be registered as their referral. It is important to note that this action is irreversible",
+          "add_btn": "Add"
+      },
+      "list_friends": {
+          "title": "List of your friends",
+          "no_friends_invited": "You haven’t invited anyone yet"
+      },
+      "invite_btn": "Invite a friend",
+      "invite_text": "Join me on this awesome Lottery JFOX Telegram Mini App!",
+      "copy_btn": {
+          "success": "Copied link to clipboard!",
+          "error": "Error copied link to clipboard!"
+      }
+  },
+  "profile": {
+      "titles": {
+          "profile": "Profile details",
+          "wallets_miniapp": "Connect to wallets on JFox",
+          "wallets_device": "Connect to wallets on your device",
+          "connect_social": "Connect to social network"
+      },
+      "total_coin": {
+          "title": "Total coins",
+          "popup": {
+              "title": "Total coins",
+              "description": "This section displays the total number of coins you’ve earned through various activities. Coins can be used to unlock rewards, participate in events, or showcase your progress in the community."
+          }
+      },
+      "transactions": {
+          "title": "Transactions",
+          "popup": {
+              "title": "Transactions",
+              "description": "Here, you’ll find the total count of transactions you’ve completed. Transactions include sending coins, purchasing items, or redeeming rewards. Keep track of your activity to stay informed."
+          }
+      },
+      "friends": {
+          "title": "Friends",
+          "popup": {
+              "title": "Friends",
+              "description": "This shows the number of friends you’ve connected with on the platform. Having more friends enhances your experience by allowing collaboration, friendly competition, and social interactions."
+          }
+      },
+      "achievements": {
+          "title": "Achievements",
+          "popup": {
+              "title": "Achievements",
+              "description": "Your achievements are a visual representation of milestones you’ve reached. Collect badges by completing challenges, reaching goals, or being an active participant in the community. Display your achievements proudly to inspire others!"
+          }
+      },
+      "wallet": {
+          "title": "Connect to {{wallet}}",
+          "text": "Connect to Wallets",
+          "alert": {
+              "success": "Successfully connected to {{wallet}}",
+              "failure": "Not connected to {{wallet}}"
+          }
+      }
+  },
+  "game": {
+      "title": "Games",
+      "description": "Play your games anywhere",
+      "our_game": {
+          "title": "Our Games",
+          "play_btn": "Play",
+          "coming_soon_btn": "Coming Soon",
+          "lottery_game": {
+              "history": {
+                  "title": "History"
+              },
+              "error": {
+                  "title": "Insufficient Balance",
+                  "description": "You need {{maxCoinPerSpin}} coins to spin the wheel"
+              },
+              "ranking": "Top {{top}} ranking",
+              "dialog": {
+                  "title": "Congratulations",
+                  "description": "You won",
+                  "claim_btn": "Claim",
+                  "special_note": "You've won {{rewards}}! To claim your reward, share a post on social media within {{time}} days."
+              },
+              "help": {
+                  "title": "Help",
+                  "step_1": {
+                      "title": "1. Spin the Wheel",
+                      "description_1": "Click on the \"Spin\" button to start the wheel.",
+                      "description_2": "Watch as the wheel spins and slowly comes to a stop."
+                  },
+                  "step_2": {
+                      "title": "2. Wait for the Result",
+                      "description_1": "Once the wheel stops, the segment pointed at by the arrow indicates your prize.",
+                      "description_2": "If you win a reward, congratulations! If not, try again and test your luck."
+                  },
+                  "step_3": {
+                      "title": "3. Claim Your Prize",
+                      "description_1": "If you land on a winning segment, follow the instructions to claim your prize.",
+                      "description_2": "Prizes may be added to your account, sent to your email, or redeemed on-site."
+                  },
+                  "step_4": {
+                      "title": "4. Play Responsibly:",
+                      "description_1": "Each spin may cost credits or tokens, depending on the game rules.",
+                      "description_2": "Enjoy the game responsibly and set a limit for yourself."
+                  },
+                  "got_it": "I Got It",
+                  "good_luck": "Good luck, and may the odds be ever in your favor!"
+              },
+              "spins_left": "Spins Left",
+              "prizes": {
+                  "title": "Available Prizes",
+                  "description": "Spin the wheel for a chance to win one of these amazing prizes:",
+                  "prize_1": {
+                      "title": "500 Points",
+                      "description": "Receive 500 points."
+                  },
+                  "prize_2": {
+                      "title": "1000 Points",
+                      "description": "Receive 1000 points."
+                  },
+                  "prize_3": {
+                      "title": "3000 Points",
+                      "description": "Receive 3000 points."
+                  },
+                  "prize_4": {
+                      "title": "5000 Points",
+                      "description": "Receive 5,000 points."
+                  },
+                  "prize_5": {
+                      "title": "Extra Free Spin",
+                      "description": "Receive 1 additional free spin."
+                  },
+                  "prize_6": {
+                      "title": "10000 Points",
+                      "description": "Receive 10000 points."
+                  },
+                  "prize_7": {
+                      "title": "Double Points for 24 Hours",
+                      "description": "All points earned in the next 24 hours will be doubled."
+                  },
+                  "prize_8": {
+                      "title": "$1 Cash Reward",
+                      "description": "Receive $1 in cash."
+                  },
+                  "prize_9": {
+                      "title": "400 Jfox Tokens",
+                      "description": "Receive 400 Jfox tokens."
+                  },
+                  "prize_10": {
+                      "title": "0.02 Sol Tokens",
+                      "description": "Receive 0.02 Sol tokens."
+                  }
+              },
+              "top_player": "Top {{players}} players"
+          }
+      },
+      "other_game": {
+          "title": "Other Games",
+          "content": "Coming Soon"
+      },
+      "explore_btn": "Explore More",
+      "alerts": {
+          "coming_soon_alert": "Coming Soon"
+      }
+  },
+  "notifications": {
+      "taskReward": "Task Reward Received",
+      "referralBonus": "Referral Bonus Earned",
+      "lotteryEntry": "Lottery Entry",
+      "spinnerReward": "Spinner Reward",
+      "treeShakeReward": "Tree Shake Reward",
+      "swap": "Token Swap",
+      "default": "New Notification",
+      "earnPoints": "Earned Points",
+      "spendPoints": "Spent Points",
+      "status": "Status",
+      "frequency": "Frequency",
+      "completedAt": "Completed At",
+      "type": "Type",
+      "description": "Description",
+          "empty": "No notifications yet",
+  "error": "Error loading notifications"
+  },
+  "common" : {
+      "no_more_data": "No More Data"
+  },
+  "leaderboard": {
+      "error": "Error loading leaderboard",
+      "empty": "No users found",
+      "userRanking": "User Ranking",
+      "totalUsers": "Users"
+  },
+  "message": {
+      "community": {
+          "title": "Community",
+          "ask_me": "Ask me anything...",
+          "placeholder": "Type your message...",
+          "room": {
+              "title": "Your Rooms",
+              "thumbnail": "Your Rooms",
+              "description": "Description",
+              "specialties": "Specialties",
+              "favorite": "Add to Favorite",
+              "remove_favorite": "Remove Favorite",
+              "join": "Join Now"
+          }
+      },
+      "jfox": {
+          "title": "JFox",
+          "ask_me": "Ask me anything...",
+          "placeholder": "Type your message...",
+          "room": {
+              "title": "Your Bots",
+              "thumbnail": "Your Bots",
+              "description": "Description",
+              "specialties": "Specialties",
+              "favorite": "Add to Favorite",
+              "remove_favorite": "Remove Favorite",
+              "chat_with": "Chatting with {{bot}}",
+              "chat": "Chat Now"
+          }
+      }
+  }
+}

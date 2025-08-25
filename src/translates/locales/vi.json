@@ -1,0 +1,415 @@
+{    "active":"Hoạt động",
+    "inactive":"Không đoạt động",
+    "prize": "Giải thưởng",
+     "rank": "Xếp hạng",
+     "awards_season": "Mùa giải giải thưởng",
+    "minesweeper_description":"Tham gia vào trò chơi Dò mìn kinh điển và chinh phục lưới mìn! Mỗi ván chơi yêu cầu 2.000 điểm, thách thức chiến lược và độ chính xác của bạn. Leo lên bảng xếp hạng để khẳng định vị trí của mình trong giới tinh hoa. Vào cuối mùa, những người chơi xuất sắc nhất sẽ chia sẻ những phần thưởng tuyệt vời, với tổng giá trị lên đến 100 đô la. Bạn nghĩ mình có đủ khả năng? Bắt đầu dò mìn ngay!",
+    "flappy_description":"Thử thách kỹ năng của bạn trong trò chơi huyền thoại Flappy JFOX! Mỗi lần chơi tốn 2.000 xu, mang đến cơ hội vươn lên dẫn đầu bảng xếp hạng. Hãy cạnh tranh quyết liệt và hướng tới vinh quang! Vào cuối mùa giải, những người chơi xuất sắc nhất sẽ nhận được phần thưởng độc quyền, với tổng giải thưởng lên đến 500 đô la.",
+    "lottery_spinner_description":"Quay vòng quay may mắn và thử vận may của bạn ngay! Mỗi lượt quay tốn 30.000 xu và có cơ hội nhận những phần thưởng hấp dẫn. Tổng giải thưởng lên đến $500 – cơ hội chưa bao giờ lớn đến thế. Liệu may mắn có mỉm cười với bạn? Quay ngay để khám phá!",
+    "not_enough_points": "Bạn không có đủ điểm",
+    "warning_connect_social": "Cảnh báo: Bạn cần kết nối ít nhất một nền tảng xã hội để chia sẻ.",
+    "share_on_social": "Chia sẻ trên mạng xã hội",
+    "referral_code": "Mã giới thiệu",
+    "share_to_claim": "Chia sẻ để nhận phần thưởng của bạn!",
+    "no_reward": "Không có phần thưởng nào!",
+    "reward": "Vật phẩm",
+    "confirm":"Xác nhận",
+    "confirm_text":"Bạn có chắc chắn muốn đăng xuất không?",
+  "logout":"Đăng xuất",
+    "comming_soon":"Sắp diễn ra",
+  "welcome": {
+      "title": "Chào mừng đến với JFox Lottery",
+      "airdrop_check": "Kiểm tra Airdrop",
+      "tele": {
+          "title": "Telegram Premium",
+          "checking": "Đang kiểm tra...",
+          "yes": "Có",
+          "no": "Không"
+      },
+      "account": {
+          "title": "Tuổi tài khoản",
+          "age": "{{years}} năm"
+      },
+      "description": "Thông tin tài khoản Telegram của bạn đã được xác minh. Bạn đã sẵn sàng khám phá JFOX Lottery!",
+      "dont_show_again": "Không hiển thị lại",
+      "action": "Bắt đầu!"
+  },
+      "navbar": {
+          "missions": "Hoạt động",
+          "games": "Trò chơi",
+          "airdrop": "Airdrop",
+          "friends": "Bạn bè",
+          "profile": "Hồ sơ",
+          "settings": "Cài đặt",
+          "message": "Tin nhắn",
+          "chat": "Trò chuyện"
+      },
+      "tabs": {
+          "leaders_board": "Bảng xếp hạng",
+          "notifications": "Thông báo",
+          "languages": "Ngôn ngữ",
+          "lottery_spinner_history": "Lịch sử",
+          "activities": "Hoạt động"
+      },
+      "error": {
+          "title": "Trang không tồn tại",
+          "description": "Trang bạn đang tìm kiếm không tồn tại hoặc đã bị di chuyển.",
+          "back": "Quay về trang chủ",
+          "404": "Mã lỗi: 404 | Không tìm thấy"
+      },
+      "airdrop": {
+          "avatar": {
+              "title": "Tùy chỉnh hồ sơ",
+              "choose_avatar": "Chọn avatar",
+              "choose_frame": "Chọn màu khung",
+              "choose_archivement": "Chọn thành tích"
+          },
+          "tree_coin": {
+              "title": "Kiếm xu hàng ngày",
+              "tree_level": "Cấp độ",
+              "watered": "Đã tưới {{time}} lần còn lại hôm nay"
+          },
+          "errors": {
+              "water_failed": "Vui lòng đợi trước khi cho ăn lại."
+          },
+          "success": {
+              "water": "Cảm ơn vì bữa ăn"
+          },
+          "help_dialog": {
+              "title": "Làm thế nào để kiếm xu?",
+              "app_name": "Lottery JFox",
+              "welcome": "Chào mừng đến với Lottery JFox, một trò chơi thú vị và bổ ích nơi chú cáo thân thiện của bạn mang lại sự giàu có và niềm vui!",
+              "how_to_play": "Cách chơi:",
+              "tap_fox": {
+                  "title": "Chạm vào cáo:",
+                  "description": "Mỗi lần bạn chạm vào cáo, bạn sẽ nhận được một số lượng xu nhất định. Nhưng hãy lưu ý! Cáo chỉ có thể cho bạn xu một lần mỗi 4 giờ, vì vậy hãy quay lại để nhận phần thưởng của mình."
+              },
+              "feed_fox": {
+                  "title": "Cho cáo ăn:",
+                  "description": "Để giúp cáo của bạn mạnh mẽ và hào phóng hơn, hãy cho nó ăn cá! Mỗi lần cho ăn sẽ tăng cấp độ của cáo, mở khóa phần thưởng lớn hơn."
+              },
+              "level_up": {
+                  "title": "Tăng cấp:",
+                  "description": "Cáo có 6 cấp độ, và với mỗi cấp độ mới, số lượng xu bạn kiếm được sẽ tăng lên đáng kể."
+              },
+              "features": "Tính năng:",
+              "companion": {
+                  "title": "Bạn đồng hành đáng yêu:",
+                  "description": "Xem cáo của bạn trở nên dễ thương và năng động hơn khi tăng cấp."
+              },
+              "rewards": {
+                  "title": "Phần thưởng tăng dần:",
+                  "description": "Cấp độ cao hơn đồng nghĩa với phần thưởng lớn hơn! Hãy cố gắng tăng cấp cáo của bạn để tối đa hóa thu nhập."
+              },
+              "gameplay": {
+                  "title": "Lối chơi đơn giản:",
+                  "description": "Dễ chơi và phù hợp với mọi lứa tuổi. Chỉ cần chạm, cho ăn và thu thập!"
+              },
+              "ready": "Bạn đã sẵn sàng chăm sóc cáo của mình và phát triển tài sản chưa?",
+              "start": "Hãy bắt đầu chơi Lottery JFox ngay bây giờ và tận hưởng niềm vui kiếm xu trong khi kết nối với thú cưng ảo của bạn! 🦊💰"
+          },
+          "fox": {
+              "coin_tap": "{{coins}} / mỗi lần chạm"
+          }
+      },
+      "settings": {
+          "title": "Cài đặt",
+          "terms": "Điều khoản và Chính sách",
+          "sound": "Âm thanh",
+          "language": {
+              "title": "Chọn ngôn ngữ",
+              "select_default": "Chọn ngôn ngữ",
+              "en": "Tiếng Anh",
+              "en-US": "Tiếng Anh (Mỹ)",
+              "en-GB": "Tiếng Anh (Anh)",
+              "fr": "Tiếng Pháp",
+              "fr-FR": "Tiếng Pháp (Pháp)",
+              "fr-CA": "Tiếng Pháp (Canada)",
+              "de": "Tiếng Đức",
+              "de-DE": "Tiếng Đức (Đức)",
+              "es": "Tiếng Tây Ban Nha",
+              "es-ES": "Tiếng Tây Ban Nha (Tây Ban Nha)",
+              "es-MX": "Tiếng Tây Ban Nha (Mexico)",
+              "vi": "Tiếng Việt",
+              "vi-VN": "Tiếng Việt (Việt Nam)",
+              "ru": "Tiếng Nga",
+              "ru-RU": "Tiếng Nga (Nga)",
+              "zh": "Tiếng Trung",
+              "zh-CN": "Tiếng Trung (Giản thể)",
+              "zh-TW": "Tiếng Trung (Phồn thể)",
+              "ja": "Tiếng Nhật",
+              "ja-JP": "Tiếng Nhật (Nhật Bản)",
+              "ko": "Tiếng Hàn",
+              "ko-KR": "Tiếng Hàn (Hàn Quốc)",
+              "ar": "Tiếng Ả Rập",
+              "ar-SA": "Tiếng Ả Rập (Ả Rập Xê Út)",
+              "ar-EG": "Tiếng Ả Rập (Ai Cập)"
+          },
+          "referral": {
+              "title": "Trở thành người giới thiệu"     
+          },
+          "delete": {
+              "title": "Xóa tài khoản",
+              "popup": {
+                  "title": "Bạn có chắc chắn muốn xóa tài khoản?",
+                  "description": "Tất cả dữ liệu của bạn bao gồm tiến trình trò chơi, thành tích, mua hàng sẽ bị xóa vĩnh viễn",
+                  "cancel": "Hủy",
+                  "delete": "Xóa tài khoản"
+              }
+          }
+      },
+      "missions": {
+          "title": "Hoạt động hàng ngày",
+          "description": "Hoàn thành các hoạt động để nâng cấp thành tích",
+          "tab_missions": {
+              "daily": "Hàng ngày",
+              "events": "Cộng đồng",
+              "tasks": "Hoạt động",
+              "community": "Cộng đồng"
+          },
+          "claim_your_reward": "Nhận phần thưởng",
+          "error_loading_missions": "Lỗi khi tải nhiệm vụ",
+          "action_btn": {
+              "start": "Bắt đầu",
+              "completed": "Hoàn thành",
+              "pending": "Đang chờ",
+              "claim": "Nhận",
+              "coming_soon": "Sắp ra mắt!"
+          }
+      },
+      "friends": {
+          "title": "Mời bạn bè",
+          "description": "Bạn và bạn bè sẽ nhận được phần thưởng",
+          "add": {
+              "title": "Gửi lời mời",
+              "description": "cho bạn và bạn bè"
+          },
+          "add_premium": {
+              "title": "Mời bạn bè với Telegram Premium",
+              "description": "cho bạn và bạn bè"
+          },
+          "become_referral_btn": "Trở thành người giới thiệu",
+          "referral": {
+              "title": "Trở thành người giới thiệu",
+              "description": "Để trở thành người giới thiệu của bạn bè, hãy thêm liên kết giới thiệu của họ. Sau đó, bạn sẽ được đăng ký làm người giới thiệu của họ. Lưu ý rằng hành động này không thể hoàn tác",
+              "add_btn": "Thêm"
+          },
+          "list_friends": {
+              "title": "Danh sách bạn bè",
+              "no_friends_invited": "Bạn chưa mời ai"
+          },
+          "invite_btn": "Mời bạn bè",
+          "invite_text": "Tham gia cùng tôi trên ứng dụng Telegram Mini App Lottery JFOX tuyệt vời này!",
+          "copy_btn": {
+              "success": "Đã sao chép liên kết vào bộ nhớ tạm!",
+              "error": "Lỗi khi sao chép liên kết!"
+          }
+      },
+      "profile": {
+          "titles": {
+              "profile": "Chi tiết hồ sơ",
+              "wallets_miniapp": "Kết nối ví trên JFox",
+              "wallets_device": "Kết nối ví trên thiết bị của bạn",
+              "connect_social": "Kết nối với mạng xã hội"
+  
+          },
+          "total_coin": {
+              "title": "Tổng số xu",
+              "popup": {
+                  "title": "Tổng số xu",
+                  "description": "Phần này hiển thị tổng số xu bạn đã kiếm được thông qua các hoạt động khác nhau. Xu có thể được sử dụng để mở khóa phần thưởng, tham gia sự kiện hoặc thể hiện tiến trình của bạn trong cộng đồng."
+              }
+          },
+          "transactions": {
+              "title": "Giao dịch",
+              "popup": {
+                  "title": "Giao dịch",
+                  "description": "Tại đây, bạn sẽ tìm thấy tổng số giao dịch bạn đã hoàn thành. Giao dịch bao gồm gửi xu, mua hàng hoặc đổi phần thưởng. Theo dõi hoạt động của bạn để luôn cập nhật."
+              }
+          },
+          "friends": {
+              "title": "Bạn bè",
+              "popup": {
+                  "title": "Bạn bè",
+                  "description": "Phần này hiển thị số lượng bạn bè bạn đã kết nối trên nền tảng. Có nhiều bạn bè hơn sẽ nâng cao trải nghiệm của bạn bằng cách cho phép hợp tác, cạnh tranh thân thiện và tương tác xã hội."
+              }
+          },
+          "achievements": {
+              "title": "Thành tích",
+              "popup": {
+                  "title": "Thành tích",
+                  "description": "Thành tích của bạn là biểu tượng đại diện cho các cột mốc bạn đã đạt được. Thu thập huy hiệu bằng cách hoàn thành thử thách, đạt mục tiêu hoặc là người tham gia tích cực trong cộng đồng. Hãy tự hào thể hiện thành tích của bạn để truyền cảm hứng cho người khác!"
+              }
+          },
+          "wallet": {
+              "title": "Kết nối với {{wallet}}",
+              "alert": {
+                  "success": "Đã kết nối thành công với {{wallet}}",
+                  "failure": "Không kết nối được với {{wallet}}"
+              }
+          }
+      },
+      "game": {
+          "title": "Trò chơi",
+          "description": "Chơi trò chơi của bạn ở mọi nơi",
+          "our_game": {
+              "title": "Trò chơi của chúng tôi",
+              "play_btn": "Chơi",
+              "coming_soon_btn": "Sắp ra mắt",
+              "lottery_game": {
+                  "history": {
+                      "title": "Lịch sử"
+                  },
+                  "error": {
+                      "title": "Số dư không đủ",
+                      "description": "Bạn cần {{maxCoinPerSpin}} xu để quay bánh xe"
+                  },
+                  "ranking": "Top {{top}} xếp hạng",
+                  "dialog": {
+                      "title": "Chúc mừng",
+                      "description": "Bạn đã thắng",
+                      "claim_btn": "Nhận",
+                      "special_note": "Bạn đã giành được {{rewards}}! Để nhận phần thưởng của mình, hãy chia sẻ một bài đăng trên mạng xã hội trong vòng {{time}} ngày."
+                  },
+                  "help": {
+                      "title": "Trợ giúp",
+                      "step_1": {
+                          "title": "1. Quay bánh xe",
+                          "description_1": "Nhấn vào nút \"Quay\" để bắt đầu.",
+                          "description_2": "Xem bánh xe quay và dừng lại từ từ."
+                      },
+                      "step_2": {
+                          "title": "2. Chờ kết quả",
+                          "description_1": "Khi bánh xe dừng lại, phần được mũi tên chỉ vào sẽ là phần thưởng của bạn.",
+                          "description_2": "Nếu bạn thắng, xin chúc mừng! Nếu không, hãy thử lại và kiểm tra vận may của bạn."
+                      },
+                      "step_3": {
+                          "title": "3. Nhận phần thưởng",
+                          "description_1": "Nếu bạn trúng phần thưởng, hãy làm theo hướng dẫn để nhận phần thưởng.",
+                          "description_2": "Phần thưởng có thể được thêm vào tài khoản, gửi đến email hoặc đổi tại chỗ."
+                      },
+                      "step_4": {
+                          "title": "4. Chơi có trách nhiệm:",
+                          "description_1": "Mỗi lần quay có thể tốn tín dụng hoặc token, tùy thuộc vào luật chơi.",
+                          "description_2": "Hãy chơi có trách nhiệm và đặt giới hạn cho bản thân."
+                      },
+                      "got_it": "Tôi hiểu rồi",
+                      "good_luck": "Chúc may mắn, và mong rằng vận may sẽ luôn ở bên bạn!"
+                  },
+                  "spins_left": "Số lượt quay còn lại",
+                  "prizes": {
+                      "title": "Phần thưởng có sẵn",
+                      "description": "Quay bánh xe để có cơ hội nhận một trong những phần thưởng tuyệt vời này:",
+                      "prize_1": {
+                          "title": "500 Điểm",
+                          "description": "Nhận 500 điểm."
+                      },
+                      "prize_2": {
+                          "title": "1000 Điểm",
+                          "description": "Nhận 1000 điểm."
+                      },
+                      "prize_3": {
+                          "title": "3000 Điểm",
+                          "description": "Nhận 3000 điểm."
+                      },
+                      "prize_4": {
+                          "title": "5000 Điểm",
+                          "description": "Nhận 5,000 điểm."
+                      },
+                      "prize_5": {
+                          "title": "Thêm lượt quay miễn phí",
+                          "description": "Nhận thêm 1 lượt quay miễn phí."
+                      },
+                      "prize_6": {
+                          "title": "10000 Điểm",
+                          "description": "Nhận 10000 điểm."
+                      },
+                      "prize_7": {
+                          "title": "Nhân đôi điểm trong 24 giờ",
+                          "description": "Tất cả điểm kiếm được trong 24 giờ tới sẽ được nhân đôi."
+                      },
+                      "prize_8": {
+                          "title": "Phần thưởng $1 tiền mặt",
+                          "description": "Nhận $1 tiền mặt."
+                      },
+                      "prize_9": {
+                          "title": "400 Jfox Tokens",
+                          "description": "Nhận 400 đồng Jfox."
+                      },
+                      "prize_10": {
+                          "title": "0.02 Sol Tokens",
+                          "description": "Nhận 0.02 token Sol."
+                      }
+                  },
+                  "top_player": "Top {{players}} người chơi"
+              }
+          },
+          "other_game": {
+              "title": "Trò chơi khác",
+              "content": "Sắp ra mắt"
+          },
+          "explore_btn": "Khám phá thêm",
+          "alerts": {
+              "coming_soon_alert": "Sắp ra mắt"
+          }
+      },
+      "notifications": {
+          "taskReward": "Đã nhận phần thưởng nhiệm vụ",
+          "referralBonus": "Đã nhận thưởng giới thiệu",
+          "lotteryEntry": "Tham gia xổ số",
+          "spinnerReward": "Phần thưởng quay số",
+          "treeShakeReward": "Phần thưởng rung cây",
+          "swap": "Hoán đổi token",
+          "default": "Thông báo mới",
+          "earnPoints": "Đã kiếm điểm",
+          "spendPoints": "Đã tiêu điểm",
+          "status": "Trạng thái",
+          "frequency": "Tần suất",
+          "completedAt": "Hoàn thành lúc",
+          "type": "Loại",
+          "description": "Mô tả",
+          "empty": "Chưa có thông báo",
+          "error": "Lỗi khi tải thông báo"
+      },
+      "common": {
+          "no_more_data": "Không còn dữ liệu"
+      },
+      "leaderboard": {
+          "error": "Lỗi khi tải bảng xếp hạng",
+          "empty": "Không tìm thấy người dùng",
+          "userRanking": "Xếp hạng người dùng",
+          "totalUsers": "Người dùng"
+      },
+      "message": {
+      "community": {
+          "title": "Cộng đồng",
+          "ask_me": "Hỏi tôi bất cứ điều gì...",
+          "placeholder": "Nhập tin nhắn của bạn...",
+          "room": {
+              "title": "Phòng của bạn trong JFox",
+              "thumbnail": "Phòng của bạn",
+              "description": "Mô tả",
+              "specialties": "Chuyên môn",
+              "favorite": "Thêm vào yêu thích",
+              "remove_favorite": "Xóa khỏi yêu thích",
+              "join": "Tham gia ngay"
+          }
+      },
+      "jfox": {
+          "title": "JFox",
+          "ask_me": "Hỏi tôi bất cứ điều gì...",
+          "placeholder": "Nhập tin nhắn của bạn...",
+          "room": {
+              "title": "Phòng của bạn trong JFox",
+              "thumbnail": "Bot của bạn",
+              "description": "Mô tả",
+              "specialties": "Chuyên môn",
+              "favorite": "Thêm vào yêu thích",
+              "remove_favorite": "Xóa khỏi yêu thích",
+              "chat_with": "Đang trò chuyện với {{bot}}",
+              "chat": "Trò chuyện ngay"
+          }
+      }
+  }
+  }
+  

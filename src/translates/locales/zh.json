@@ -1,0 +1,413 @@
+{   "inactive":"非活跃",
+   "active":"活跃",
+    "prize": "奖品",
+     "rank": "排名",
+    "awards_season": "奖项季节",
+    "minesweeper_description":"沉浸在经典的扫雷游戏中，智胜棋盘！每局游戏需消耗2000积分，挑战你的策略与精准度。登上排行榜顶端，赢得属于你的精英之位。赛结束时，表现最出色的玩家将分享高达100美元的丰厚奖励。你准备好迎接挑战了吗？现在就开始扫雷吧！",
+     "flappy_description":"在经典的 Flappy JFOX 中测试你的技能吧！每次尝试需消耗 2,000 金币，给你一个登上排行榜首的机会。激烈竞争，追求卓越！赛季结束时，表现最好的玩家将获得专属奖励，总奖金高达 500 美元。",
+    "lottery_spinner_description":"试试运气，转动抽奖幸运轮！每次抽奖需花费30,000金币，有机会赢取丰厚大奖。总奖池高达500美元，机会不容错过。幸运会降临到你头上吗？立即抽奖，揭晓答案！",
+    "not_enough_points": "您的积分不足",
+    "warning_connect_social": "警告：您需要连接至少一个社交平台才能分享。",
+    "share_on_social": "在社交平台上分享",
+    "referral_code": "推荐码",
+    "share_to_claim": "分享以领取你的奖励！",
+    "no_reward": "没有可用的奖励！" ,
+    "reward": "物品",
+    "confirm":"确认",
+    "confirm_text":"你确定要登出吗？",
+    "comming_soon":"即将推出",
+    "logout":"登出",
+  "welcome": {
+      "title": "欢迎来到 JFox 彩票",
+      "airdrop_check": "空投检查",
+      "tele": {
+          "title": "Telegram 高级版",
+          "checking": "正在检查...",
+          "yes": "是",
+          "no": "否"
+      },
+      "account": {
+          "title": "账户年龄",
+          "age": "{{years}} 年"
+      },
+      "description": "您的 Telegram 账户信息已验证。您已准备好探索 JFOX 彩票！",
+      "dont_show_again": "不再显示",
+      "action": "开始吧！"
+  },
+      "navbar": {
+          "missions": "任务",
+          "games": "游戏",
+          "airdrop": "空投",
+          "friends": "好友",
+          "profile": "个人资料",
+          "settings": "设置",
+          "message": "信息"
+      },
+      "tabs": {
+          "leaders_board": "排行榜",
+          "notifications": "通知",
+          "languages": "语言",
+          "lottery_spinner_history": "历史记录",
+          "activities": "活动"
+      },
+      "error": {
+          "title": "页面未找到",
+          "description": "您寻找的页面不存在或已被移动。",
+          "back": "返回首页",
+          "404": "错误代码：404 | 未找到"
+      },
+      "airdrop": {
+          "avatar": {
+              "title": "自定义您的个人资料",
+              "choose_avatar": "选择您的头像",
+              "choose_frame": "选择边框颜色",
+              "choose_archivement": "选择成就"
+          },
+          "tree_coin": {
+              "title": "每日赚取硬币",
+              "tree_level": "等级",
+              "watered": "今天还可以浇水{{time}}次"
+          },
+          "errors": {
+              "water_failed": "请等待后再喂食。"
+          },
+          "success": {
+              "water": "感谢您的喂食"
+          },
+          "help_dialog": {
+              "title": "如何赚取硬币？",
+              "app_name": "Lottery JFox",
+              "welcome": "欢迎来到Lottery JFox，这是一款有趣且有益的游戏，您友好的狐狸伙伴将为您带来财富和快乐！",
+              "how_to_play": "如何玩：",
+              "tap_fox": {
+                  "title": "点击狐狸：",
+                  "description": "每次点击狐狸，您都会获得一定数量的硬币作为奖励。但有一个限制！狐狸每4小时只能给您一次硬币，所以请记得回来领取您的财富。"
+              },
+              "feed_fox": {
+                  "title": "喂食狐狸：",
+                  "description": "为了帮助您的狐狸变得更强大和慷慨，请用鱼喂它！每次喂食都会提高狐狸的等级，解锁更大的奖励。"
+              },
+              "level_up": {
+                  "title": "升级：",
+                  "description": "狐狸有6个等级，每升一级，您赚取的硬币数量都会显著增加。"
+              },
+              "features": "特点：",
+              "companion": {
+                  "title": "可爱的伙伴：",
+                  "description": "看着您的狐狸随着等级提升变得更可爱、更活泼。"
+              },
+              "rewards": {
+                  "title": "渐进式奖励：",
+                  "description": "更高的等级意味着更大的奖励！努力提升狐狸的等级，最大化您的收益。"
+              },
+              "gameplay": {
+                  "title": "简单的游戏玩法：",
+                  "description": "易于上手，适合所有年龄段。只需点击、喂食和收集！"
+              },
+              "ready": "准备好照顾您的狐狸并增加您的财富了吗？",
+              "start": "立即开始玩Lottery JFox，享受赚取硬币的刺激，同时与您的虚拟宠物建立联系！🦊💰"
+          },
+          "fox": {
+              "coin_tap": "{{coins}} / 每次点击"
+          }
+      },
+      "settings": {
+          "title": "设置",
+          "terms": "条款和政策",
+          "sound": "声音",
+          "language": {
+              "title": "选择您的语言",
+              "select_default": "选择语言",
+              "en": "英语",
+              "en-US": "英语（美国）",
+              "en-GB": "英语（英国）",
+              "fr": "法语",
+              "fr-FR": "法语（法国）",
+              "fr-CA": "法语（加拿大）",
+              "de": "德语",
+              "de-DE": "德语（德国）",
+              "es": "西班牙语",
+              "es-ES": "西班牙语（西班牙）",
+              "es-MX": "西班牙语（墨西哥）",
+              "vi": "越南语",
+              "vi-VN": "越南语（越南）",
+              "ru": "俄语",
+              "ru-RU": "俄语（俄罗斯）",
+              "zh": "中文",
+              "zh-CN": "中文（简体）",
+              "zh-TW": "中文（繁体）",
+              "ja": "日语",
+              "ja-JP": "日语（日本）",
+              "ko": "韩语",
+              "ko-KR": "韩语（韩国）",
+              "ar": "阿拉伯语",
+              "ar-SA": "阿拉伯语（沙特阿拉伯）",
+              "ar-EG": "阿拉伯语（埃及）"
+          },
+          "referral": {
+              "title": "成为推荐人"
+          },
+          "delete": {
+              "title": "删除账户",
+              "popup": {
+                  "title": "您确定要删除您的账户吗？",
+                  "description": "您的所有数据，包括游戏进度、成就、购买记录都将被永久删除",
+                  "cancel": "取消",
+                  "delete": "删除账户"
+              }
+          }
+      },
+      "missions": {
+          "title": "每日活动",
+          "description": "完成活动以提升你的成就",
+          "tab_missions": {
+              "daily": "每日",
+              "events": "社区",
+              "tasks": "活动",
+              "community": "社区"
+          },
+          "claim_your_reward": "领取您的奖励",
+          "error_loading_missions": "加载任务时出错",
+          "action_btn": {
+              "start": "开始",
+              "completed": "已完成",
+              "pending": "待处理",
+              "claim": "领取",
+              "coming_soon": "即将推出！"
+          }
+      },
+      "friends": {
+          "title": "邀请好友",
+          "description": "您和您的好友都将获得奖励",
+          "add": {
+              "title": "发送邀请",
+              "description": "为您和您的好友"
+          },
+          "add_premium": {
+              "title": "邀请Telegram Premium好友",
+              "description": "为您和您的好友"
+          },
+          "become_referral_btn": "成为推荐人",
+          "referral": {
+              "title": "成为推荐人",
+              "description": "要成为您好友的推荐人，请添加他们的推荐链接。之后，您将被注册为他们的推荐人。请注意，此操作不可逆",
+              "add_btn": "添加"
+          },
+          "list_friends": {
+              "title": "您的好友列表",
+              "no_friends_invited": "您还没有邀请任何人"
+          },
+          "invite_btn": "邀请好友",
+          "invite_text": "加入这个精彩的Telegram迷你应用程序Lottery JFOX！",
+          "copy_btn": {
+              "success": "链接已复制到剪贴板！",
+              "error": "复制链接到剪贴板时出错！"
+          }
+      },
+      "profile": {
+          "titles": {
+              "profile": "个人资料详情",
+  "wallets_miniapp": "连接JFox上的钱包",
+  "wallets_device": "连接您设备上的钱包",
+  "connect_social": "连接到社交网络"
+          },
+          "total_coin": {
+              "title": "总硬币数",
+              "popup": {
+                  "title": "总硬币数",
+                  "description": "此部分显示您通过各种活动赚取的总硬币数。硬币可用于解锁奖励、参与活动或展示您在社区中的进度。"
+              }
+          },
+          "transactions": {
+              "title": "交易",
+              "popup": {
+                  "title": "交易",
+                  "description": "在这里，您将找到您完成的交易总数。交易包括发送硬币、购买物品或兑换奖励。跟踪您的活动以保持了解。"
+              }
+          },
+          "friends": {
+              "title": "好友",
+              "popup": {
+                  "title": "好友",
+                  "description": "这显示您在平台上连接的好友数量。拥有更多好友可以增强您的体验，允许合作、友好竞争和社交互动。"
+              }
+          },
+          "achievements": {
+              "title": "成就",
+              "popup": {
+                  "title": "成就",
+                  "description": "您的成就是您达到的里程碑的视觉表示。通过完成挑战、达到目标或成为社区的活跃参与者来收集徽章。自豪地展示您的成就以激励他人！"
+              }
+          },
+          "wallet": {
+              "title": "连接到{{wallet}}",
+              "alert": {
+                  "success": "成功连接到{{wallet}}",
+                  "failure": "未连接到{{wallet}}"
+              }
+          }
+      },
+      "game": {
+          "title": "游戏",
+          "description": "随时随地玩您的游戏",
+          "our_game": {
+              "title": "我们的游戏",
+              "play_btn": "玩",
+              "coming_soon_btn": "即将推出",
+              "lottery_game": {
+                  "history": {
+                      "title": "历史记录"
+                  },
+                  "error": {
+                      "title": "余额不足",
+                      "description": "你需要 {{maxCoinPerSpin}} 个硬币来转动轮盘"
+                  },
+                  "ranking": "前{{top}}名",
+                  "dialog": {
+                      "title": "恭喜",
+                      "description": "您赢了",
+                      "claim_btn": "领取",
+                      "special_note": "您已赢得 {{rewards}}！要领取奖励，请在 {{time}} 天内在社交媒体上分享一则帖子。"
+                  },
+                  "help": {
+                      "title": "帮助",
+                      "step_1": {
+                          "title": "1. 旋转轮盘",
+                          "description_1": "点击“旋转”按钮开始旋转轮盘。",
+                          "description_2": "观看轮盘旋转并慢慢停止。"
+                      },
+                      "step_2": {
+                          "title": "2. 等待结果",
+                          "description_1": "当轮盘停止时，箭头指向的段表示您的奖品。",
+                          "description_2": "如果您赢得了奖励，恭喜！如果没有，请再试一次，测试您的运气。"
+                      },
+                      "step_3": {
+                          "title": "3. 领取您的奖品",
+                          "description_1": "如果您落在获胜段上，请按照说明领取您的奖品。",
+                          "description_2": "奖品可能会添加到您的账户、发送到您的电子邮件或现场兑换。"
+                      },
+                      "step_4": {
+                          "title": "4. 负责任地玩：",
+                          "description_1": "每次旋转可能会花费积分或代币，具体取决于游戏规则。",
+                          "description_2": "享受游戏并为自己设定一个限制。"
+                      },
+                      "got_it": "我明白了",
+                      "good_luck": "祝您好运，愿好运永远与您同在！"
+                  },
+                  "spins_left": "剩余旋转次数",
+                  "prizes": {
+                      "title": "可用奖品",
+                      "description": "旋转轮盘有机会赢得这些惊人的奖品：",
+                      "prize_1": {
+                          "title": "500积分",
+                          "description": "获得500积分。"
+                      },
+                      "prize_2": {
+                          "title": "1000积分",
+                          "description": "获得1000积分。"
+                      },
+                      "prize_3": {
+                          "title": "3000积分",
+                          "description": "获得3000积分。"
+                      },
+                      "prize_4": {
+                          "title": "5000积分",
+                          "description": "获得5000积分。"
+                      },
+                      "prize_5": {
+                          "title": "额外免费旋转",
+                          "description": "获得1次额外免费旋转。"
+                      },
+                      "prize_6": {
+                          "title": "10000积分",
+                          "description": "获得10000积分。"
+                      },
+                      "prize_7": {
+                          "title": "24小时双倍积分",
+                          "description": "在接下来的24小时内获得的所有积分将翻倍。"
+                      },
+                      "prize_8": {
+                          "title": "1美元现金奖励",
+                          "description": "获得1美元现金。"
+                      },
+                      "prize_9": {
+                          "title": "400 Jfox代币",
+                          "description": "获得400 Jfox代币。"
+                      },
+                      "prize_10": {
+                          "title": "0.02 Sol代币",
+                          "description": "获得0.02 Sol代币。"
+                      }
+                  },
+                  "top_player": "前{{players}}名玩家"
+              }
+          },
+          "other_game": {
+              "title": "其他游戏",
+              "content": "即将推出"
+          },
+          "explore_btn": "了解更多",
+          "alerts": {
+              "coming_soon_alert": "即将推出"
+          }
+      },
+      "notifications": {
+          "taskReward": "任务奖励已收到",
+          "referralBonus": "已获得推荐奖励",
+          "lotteryEntry": "彩票参与",
+          "spinnerReward": "旋转奖励",
+          "treeShakeReward": "摇树奖励",
+          "swap": "代币交换",
+          "default": "新通知",
+          "earnPoints": "已获得积分",
+          "spendPoints": "已花费积分",
+          "status": "状态",
+          "frequency": "频率",
+          "completedAt": "完成时间",
+          "type": "类型",
+          "description": "描述",
+          "empty": "还没有通知",
+          "error": "加载通知时出错"
+      },
+      "common": {
+          "no_more_data": "没有更多数据"
+      },
+      "leaderboard": {
+          "error": "加载排行榜时出错",
+          "empty": "未找到用户",
+          "userRanking": "用户排名",
+          "totalUsers": "用户"
+      },
+      "message": {
+      "community": {
+          "title": "社区",
+          "ask_me": "问我任何问题...",
+          "placeholder": "输入你的消息...",
+          "room": {
+              "title": "你的 JFox 房间",
+              "thumbnail": "你的房间",
+              "description": "描述",
+              "specialties": "专长",
+              "favorite": "添加到收藏夹",
+              "remove_favorite": "从收藏夹中移除",
+              "join": "立即加入"
+          }
+      },
+      "jfox": {
+          "title": "JFox",
+          "ask_me": "问我任何问题...",
+          "placeholder": "输入你的消息...",
+          "room": {
+              "title": "你的 JFox 房间",
+              "thumbnail": "你的机器人",
+              "description": "描述",
+              "specialties": "专长",
+              "favorite": "添加到收藏夹",
+              "remove_favorite": "从收藏夹中移除",
+              "chat_with": "正在与 {{bot}} 聊天",
+              "chat": "立即聊天"
+          }
+      }
+  }
+  }
+  
